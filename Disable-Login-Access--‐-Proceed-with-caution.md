@@ -21,3 +21,15 @@ PasswordAuthentication no
 # Change to no to disable s/key passwords
 ChallengeResponseAuthentication no
 ```
+
+Need not tell you to save and quit :wq
+
+after doing so restart ssh with
+
+```
+rcsshd restart
+```
+
+on your next login you won't see any nonsense. 
+
+We learnt it free we give it free
